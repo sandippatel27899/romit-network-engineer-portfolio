@@ -106,6 +106,14 @@ h1 {
   border-radius: 14px;
   padding: 20px;
 }
+.profile {
+  width: 94px;
+  height: 94px;
+  border-radius: 50%;
+  border: 2px solid #2a5d92;
+  object-fit: cover;
+  margin-bottom: 8px;
+}
 .hero-card h3 { margin-top: 0; }
 .hero-card ul { margin: 0; padding-left: 20px; color: var(--muted); }
 
@@ -129,8 +137,9 @@ h2 { margin-top: 0; font-size: 30px; }
   border-radius: 12px;
   padding: 18px;
 }
+.single { max-width: 900px; }
 .card h3 { margin-top: 0; }
-.card p { color: var(--muted); }
+.card p, .muted { color: var(--muted); }
 
 .badges { display: flex; flex-wrap: wrap; gap: 10px; }
 .badges span {
